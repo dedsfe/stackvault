@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "stackvault": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/Users/andrefelipe/Programação/DNA/StackVault/agent/dist/mcp.js"
+      ]
+    },
+    "supabase": {
+      "type": "http",
+      "url": "https://mcp.supabase.com/mcp?project_ref=urcmxhpmebucpopuxioj"
+    }
+  }
+}
